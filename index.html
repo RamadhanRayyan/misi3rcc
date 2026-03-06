@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Zakat</title>
+  <link href="src/output.css" rel="stylesheet">
+  
+</head>
+<body class="bg-gray-100 font-sans">
+
+
+<header class="bg-green-600 text-white py-6 shadow">
+  <div class="max-w-5xl mx-auto text-center">
+    <h1 class="text-3xl font-bold">Kalkulator Zakat</h1>
+    <p class="text-green-100 mt-2">Hitung zakat dari penghasilan dan juga emas</p>
+  </div>
+</header>
+
+<main class="py-10 px-4">
+  <div class="max-w-3xl mx-auto bg-white rounded-xl shadow p-8 space-y-8">
+    
+    <!-- ini drpdwn -->
+    <section class="text-center">
+      <h2 class="text-xl font-semibold mb-4">Jenis Zakat</h2>
+      <select id="jenisZakat"
+        class="w-full max-w-sm mx-auto block border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-green-600 focus:outline-none">
+        <option value="penghasilan">Zakat Penghasilan</option>
+        <option value="emas">Zakat Emas</option>
+      </select>
+    </section>
+
+    <!-- zakat pengahsailan -->
+    <section id="formPenghasilan" class="space-y-4">
+      <h3 class="text-lg font-semibold">Data Penghasilan</h3>
+      <div>
+        <label class="block mb-1">Penghasilan Per Bulan</label>
+        <input type="number" id="gaji" placeholder="Contoh: 500000000"
+          class="w-full border border-gray-300 rounded-lg p-3">
+      </div>
+      <div>
+        <label class="block mb-1">Penghasilan Tambahan</label>
+        <input type="number" id="penghasilanLain" placeholder="Contoh: 100000000""
+          class="w-full border border-gray-300 rounded-lg p-3">
+      </div>
+    </section>
+
+    <!-- zakat emas -->
+    <section id="formEmas" class="space-y-4 hidden">
+      <h3 class="text-lg font-semibold">Data Emas</h3>
+      <div>
+        <label class="block mb-1">Total Emas (gram)</label>
+        <input type="number" id="jumlahEmas" class="w-full border border-gray-300 rounded-lg p-3">
+      </div>
+      <div>
+        <label class="block mb-1">Harga Emas / Gram</label>
+        <input type="number" id="hargaEmas" class="w-full border border-gray-300 rounded-lg p-3">
+      </div>
+    </section>
+
+    <section class="text-center">
+      <button id="btnHitung"
+        class="bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-3 rounded-lg transition">
+        Hitung Zakat
+      </button>
+    </section>
+
+<!-- hasil -->
+    <section class="bg-gray-50 border rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-semibold text-center mb-4">Hasil Perhitungan</h2>
+      <div class="flex justify-between"><span>Total Harta</span><span id="totalHarta" class="font-semibold">-</span></div>
+      <div class="flex justify-between"><span>Nisab</span><span id="nisab" class="font-semibold">-</span></div>
+      <div class="flex justify-between"><span>Status</span><span id="statusZakat" class="font-semibold">-</span></div>
+      <div class="flex justify-between text-lg"><span>Zakat Dibayar</span><span id="jumlahZakat" class="font-bold text-green-700">-</span></div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="bg-gray-900 text-gray-400 text-center py-6 mt-10">
+  <p>made by iman and love. RamadhanRayyan</p>
+</footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
